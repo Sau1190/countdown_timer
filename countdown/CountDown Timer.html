@@ -102,13 +102,17 @@
     <input type="time" id="timeInput">
     <button onclick="addCountdown()">➕ Add Countdown</button>
   </div>
+  
   <div id="timers"></div>
+  
   <!-- Link your custom sound (place in same folder as this HTML) -->
+  
   <audio id="alarmSound" preload="auto">
     <source src="/countdown timer/audio/clap.m4a" type="audio/mp4">
-    Your browser does not support the audio element.
+     Your browser does not support the audio element.
   </audio>
   <script>
+    
     const alarm = document.getElementById('alarmSound');
     function addCountdown() {
       const title = document.getElementById('eventTitle').value || "Unnamed Event";
@@ -143,7 +147,8 @@
         const seconds = Math.floor((diff / 1000) % 60);
         display.textContent = `${days}d ${hours}h ${minutes}m ${seconds}s`;
       }, 1000);
-    }       
+    }    
+    
   </script>
 </body>
 </html>
