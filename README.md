@@ -1,7 +1,7 @@
-**Gen Z Countdown Timer:** A dynamic multi-timer web app featuring a bold, modern UI for tracking simultaneous events.
+**Gen Z Countdown Timer:** A responsive multi-timer web app featuring a bold, high-contrast UI for tracking simultaneous events.
 
-**Full Customization:** Create and manage personalized countdowns with custom titles, target times, and selectable alert sounds.
+**Custom Event Controls:** Create, edit, and manage concurrent countdowns with personalized titles, target timestamps, and selectable alert sounds.
 
-**Live Audio-Visual Alerts:** Smooth CSS animations paired with synchronized sound and visual effects the moment a countdown hits zero.
+**Synchronized Alerts:** Triggers fluid CSS animations and paired audio-visual cues the instant a timer hits zero.
 
-**Tech Stack:** Built from scratch using semantic HTML5, modern CSS3, and vanilla JavaScript.
+**Zero-Dependency Stack:** Engineered from scratch with semantic HTML5, modern CSS3, and vanilla JavaScript.
